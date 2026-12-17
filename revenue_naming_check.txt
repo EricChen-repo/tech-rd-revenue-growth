@@ -1,0 +1,64 @@
+Current Tag: ResearchAndDevelopmentExpense
+Apple Inc.: Key Exists
+NVIDIA CORP: Key Exists
+MICROSOFT CORP: Key Exists
+AMAZON.COM, INC.: Key DNE
+Tesla, Inc.: Key Exists
+Meta Platforms, Inc.: Key Exists
+Broadcom Inc.: Key Exists
+Micron Technology, Inc.: Key Exists
+ADVANCED MICRO DEVICES INC: Key Exists
+Palantir Technologies Inc.: Key Exists
+CISCO SYSTEMS, INC.: Key Exists
+ORACLE CORP: Key Exists
+Intel Corporation: Key Exists
+APPLIED MATERIALS INC /DE: Key Exists
+TEXAS INSTRUMENTS INC: Key Exists
+INTERNATIONAL BUSINESS MACHINES CORP: Key Exists
+QUALCOMM INC/DE: Key Exists
+Salesforce, Inc.: Key Exists
+SNOWFLAKE INC.: Key Exists
+Alphabet Inc.: Key Exists
+Current Tag: GeneralAndAdministrativeExpense
+Apple Inc.: Key Exists
+NVIDIA CORP: Key DNE
+MICROSOFT CORP: Key Exists
+AMAZON.COM, INC.: Key Exists
+Tesla, Inc.: Key DNE
+Meta Platforms, Inc.: Key Exists
+Broadcom Inc.: Key DNE
+Micron Technology, Inc.: Key DNE
+ADVANCED MICRO DEVICES INC: Key DNE
+Palantir Technologies Inc.: Key Exists
+CISCO SYSTEMS, INC.: Key Exists
+ORACLE CORP: Key Exists
+Intel Corporation: Key DNE
+APPLIED MATERIALS INC /DE: Key Exists
+TEXAS INSTRUMENTS INC: Key DNE
+INTERNATIONAL BUSINESS MACHINES CORP: Key DNE
+QUALCOMM INC/DE: Key DNE
+Salesforce, Inc.: Key Exists
+SNOWFLAKE INC.: Key Exists
+Alphabet Inc.: Key Exists
+
+Current Tag: Revenues
+Apple Inc.: Key Exists
+NVIDIA CORP: Key Exists
+MICROSOFT CORP: Key Exists
+AMAZON.COM, INC.: Key DNE
+Tesla, Inc.: Key Exists
+Meta Platforms, Inc.: Key Exists
+Broadcom Inc.: Key Exists
+Micron Technology, Inc.: Key Exists
+ADVANCED MICRO DEVICES INC: Key Exists
+Palantir Technologies Inc.: Key DNE
+CISCO SYSTEMS, INC.: Key Exists
+ORACLE CORP: Key Exists
+Intel Corporation: Key DNE
+APPLIED MATERIALS INC /DE: Key Exists
+TEXAS INSTRUMENTS INC: Key DNE
+INTERNATIONAL BUSINESS MACHINES CORP: Key Exists
+QUALCOMM INC/DE: Key Exists
+Salesforce, Inc.: Key Exists
+SNOWFLAKE INC.: Key DNE
+Alphabet Inc.: Key Exists
